@@ -18,7 +18,7 @@ Klaytn v1.5.0 State Migration: Saving Node Storage ([한국어](https://medium.c
 
 Klaytn State Trie Cache Series #1: Identifying the Cache Problem ([한국어](https://medium.com/klaytn/klaytn-state-trie-cache-series-1-cache-%EB%AC%B8%EC%A0%9C-%EC%9B%90%EC%9D%B8-%ED%8C%8C%EC%95%85%ED%95%98%EA%B8%B0-354c703e688c?source=collection_home---4------5-----------------------), [English](https://medium.com/klaytn/klaytn-state-trie-cache-series-1-identifying-the-cache-problem-990a377a92dc) )
 
-Klaytn State Trie Cache Series #2: Searching for the Optimal Cache ([한국어](https://medium.com/klaytn/klaytn-state-trie-cache-series-2-%EC%B5%9C%EC%A0%81%EC%9D%98-cache-%EC%B0%BE%EA%B8%B0-11163bfc2c31?source=collection_home---4------3-----------------------], [English](https://medium.com/klaytn/klaytn-state-trie-cache-series-2-searching-for-the-optimal-cache-cc84be140c2b) )
+Klaytn State Trie Cache Series #2: Searching for the Optimal Cache ([한국어](https://medium.com/klaytn/klaytn-state-trie-cache-series-2-%EC%B5%9C%EC%A0%81%EC%9D%98-cache-%EC%B0%BE%EA%B8%B0-11163bfc2c31?source=collection_home---4------3-----------------------), [English](https://medium.com/klaytn/klaytn-state-trie-cache-series-2-searching-for-the-optimal-cache-cc84be140c2b) )
 
 Klaytn State Trie Cache Series #3: Calculating State Trie Cache Misses ([한국어](https://medium.com/klaytn/klaytn-state-trie-cache-series-3-state-trie-cache-miss-%EA%B3%84%EC%82%B0%ED%95%98%EA%B8%B0-6762b406ec0e), [English](https://medium.com/klaytn/klaytn-state-trie-cache-series-3-calculating-state-trie-cache-misses-3f8cb24283d3) )
 
