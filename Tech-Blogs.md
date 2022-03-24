@@ -38,7 +38,8 @@ Analysis on Consensus Delay at Cypress Block 24,002,380 ([한국어,English](htt
 
 [KAS SDK] KASWallet, a wallet integrated with KAS API ([한국어](https://medium.com/klaytn/kas-sdk-kas-api%EC%99%80-%ED%86%B5%ED%95%A9%EB%90%9C-%EC%A7%80%EA%B0%91-kaswallet-5305ee90b6ca), [English](https://medium.com/klaytn/kas-sdk-kaswallet-a-wallet-integrated-with-kas-api-c07ab4c2b003) )
 
-Common Architecture of Caver ([한국어](https://medium.com/klaytn/common-architecture-of-caver-f7a7a1c554de?source=collection_home---4------6-----------------------), [English]
+Common Architecture of Caver ([한국어](https://medium.com/klaytn/common-architecture-of-caver-f7a7a1c554de?source=collection_home---4------6-----------------------), [English](https://medium.com/klaytn/common-architecture-of-caver-a714224a0047) )
+
 Using IPFS with Caver ([한국어](https://medium.com/klaytn/caver%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-ipfs-%EC%82%AC%EC%9A%A9%EB%B2%95-4889a3b29c0b?source=collection_home---4------2-----------------------), [English](https://medium.com/klaytn/using-ipfs-with-caver-964e1f721bfe) )
 
 [Caver-java] Dynamic ABI Loader ([한국어](https://medium.com/klaytn/caver-java-dynamic-abi-loader-8ccef10e7e68?source=collection_home---4------4-----------------------), [English](https://medium.com/klaytn/caver-java-dynamic-abi-loader-5b116c9db673) )
