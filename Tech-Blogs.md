@@ -34,7 +34,8 @@ Klaytn Improving Usability Series #4: Supporting Role-Based Keys on the Platform
 
 Klaytn Improving Usability Series #5: Implementing Explicit Types for Accounts and Transactions ([한국어](https://medium.com/klaytn/klaytn-%EC%82%AC%EC%9A%A9%EC%84%B1-%EA%B0%9C%EC%84%A0-series-5-%EB%AA%85%EC%8B%9C%EC%A0%81%EC%9D%B8-%ED%83%80%EC%9E%85-%EB%8F%84%EC%9E%85-910a7b254c5c?source=collection_home---4------21-----------------------), [English](https://medium.com/klaytn/klaytn-usability-improvement-series-5-implementing-explicit-types-for-accounts-and-transactions-b42882f479ae) )
 
-Analysis on Consensus Delay at Cypress Block 24,002,380 ([한국어,English](https://medium.com/klaytn/analysis-on-consensus-delay-at-cypress-block-24-002-380-7db8cb366dc1?source=---------28-----------------------((
+Analysis on Consensus Delay at Cypress Block 24,002,380 ([한국어,English](https://medium.com/klaytn/analysis-on-consensus-delay-at-cypress-block-24-002-380-7db8cb366dc1?source=---------28-----------------------) )
+
 [KAS SDK] KASWallet, a wallet integrated with KAS API ([한국어](https://medium.com/klaytn/kas-sdk-kas-api%EC%99%80-%ED%86%B5%ED%95%A9%EB%90%9C-%EC%A7%80%EA%B0%91-kaswallet-5305ee90b6ca), [English](https://medium.com/klaytn/kas-sdk-kaswallet-a-wallet-integrated-with-kas-api-c07ab4c2b003) )
 
 Common Architecture of Caver ([한국어](https://medium.com/klaytn/common-architecture-of-caver-f7a7a1c554de?source=collection_home---4------6-----------------------), [English]
@@ -42,6 +43,6 @@ Using IPFS with Caver ([한국어](https://medium.com/klaytn/caver%EB%A5%BC-%EC%
 
 [Caver-java] Dynamic ABI Loader ([한국어](https://medium.com/klaytn/caver-java-dynamic-abi-loader-8ccef10e7e68?source=collection_home---4------4-----------------------), [English](https://medium.com/klaytn/caver-java-dynamic-abi-loader-5b116c9db673) )
 
-Developing Klaytn Wallet with KAS #1 ([한국어](https://medium.com/klaytn/kas%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-klaytn-%EC%A7%80%EA%B0%91-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0-1-ced7b6d97668], [English](https://medium.com/klaytn/developing-klaytn-wallet-with-kas-1-c99df1ff8e8e) )
+Developing Klaytn Wallet with KAS #1 ([한국어](https://medium.com/klaytn/kas%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-klaytn-%EC%A7%80%EA%B0%91-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0-1-ced7b6d97668), [English](https://medium.com/klaytn/developing-klaytn-wallet-with-kas-1-c99df1ff8e8e) )
 
 Kaikas: Experience the Klaytn Wallet in Your Browser ([한국어,English](https://medium.com/klaytn/kaikas-experience-the-klaytn-wallet-in-your-browser-23771b11087f?source=---------30-----------------------) )
